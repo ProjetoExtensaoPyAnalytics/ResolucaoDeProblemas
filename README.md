@@ -6,7 +6,7 @@ O produto final deste projeto consiste em uma aplicação **Streamlit** que apre
 
 A seguir serão apresentados em detalhes os **Objetivos**, **Metodologia** e **Desenvolvimento** do projeto.
 
-Você pode acessar a aplicação clicando [aqui](https://dadosdearu.streamlit.app)
+A aplicação desta etapa foi publicada a partir do repositório [AplicativoStreamlit](https://github.com/ProjetoExtensaoPyAnalytics/AplicativoStreamlit). A versão atual do portal, reconstruída em 2026, está em [dadosdearu.streamlit.app](https://dadosdearu.streamlit.app) e no repositório [AppStreamlit_2026](https://github.com/ProjetoExtensaoPyAnalytics/AppStreamlit_2026).
 
 ---
 
@@ -23,31 +23,27 @@ O objetivo do projeto é **promover maior disseminação de informações** e ap
 Para a realização deste projeto, utilizamos a metodologia **Scrum**, que permite uma organização eficiente do trabalho em **sprints** com entregas incrementais. Cada membro do grupo foi responsável por desenvolver e implementar uma aba de navegação específica dentro da aplicação.
 
 ### Levantamento de dados junto a população de Araranguá
-Primeiramente foi desenvolvido um instrumento de coleta de dados com XX questões para identificar o perfil do respondente e os segmentos de dados de maior interesse. (Colocar link para pdf do survey). Na sequência os membros do projeto ficaram responsáveis por coletar os dados juntos a diversos segmentos da sociedade.
+Primeiramente foi desenvolvido um instrumento de coleta de dados para identificar o perfil do respondente e os segmentos de dados de maior interesse. Na sequência os membros do projeto ficaram responsáveis por coletar os dados juntos a diversos segmentos da sociedade.
 
 ### Análise de Resultados
 Foram coletadas aproximadamente 100 respostas, cuja análise resultou nos seguintes pontos:
 - Somente um pouco mais da metade dos respondentes sabem que dados públicos sobre sua cidade estão disponiveis;
 - O grupo de dados de maior interesse dos respondentes foi o de **Saúde**.
-- Para mais detalhes acesse (PDF com os resultados)
 
--- 
+---
 
 ## Desenvolvimento
 A partir da análise dos resultados optou-se por focar em análises relacionadas aos dados de **Saúde**. Os recortes escolhidos foram **Medicamentos, Vacinas, Óbitos, Internações e Saneamento**. Bases de dados públicas para os recortes foram inicialmente exploradas, resultando em um conjunto de perguntas possíveis de serem respondidas via análise e visualização de dados. 
 
-Os detalhes do desenvolvimento de cada painel, pode ser encontrado na seção [Wiki do repositório](https://github.com/seu-repo/wiki), onde são explicados:
+Os detalhes do desenvolvimento de cada painel, pode ser encontrado na [Wiki do repositório](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki), onde são explicados:
 - Os dados utilizados e como foram obtidos e tratados.
 - Os métodos de análise aplicados.
 - Como os painéis foram estruturados e pensados.
 - O impacto esperado para cada painel.
 
-Abaixo você pode acessar a Wiki para ver a documentação específica de cada painel:
-1. **[Vacinas](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Vacinas)**
-2. **[Saneamento](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Saneamento)**
-3. **[Internações](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Internações)**
-4. **[Medicamentos](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Medicamentos)**
-5. **[Óbitos](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Óbitos)**
+Documentação disponível na Wiki:
+- **[Medicamentos](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Medicamentos)**
+- **[Óbitos](https://github.com/ProjetoExtensaoPyAnalytics/ResolucaoDeProblemas/wiki/Óbitos)**
 
 A aplicação foi desenvolvida utilizando o framework **Streamlit**, uma ferramenta poderosa para criar dashboards e visualizações de dados de forma rápida e eficiente. Durante o desenvolvimento, as seguintes funcionalidades foram implementadas:
 - **Interface interativa:** Com abas de navegação claras e organizadas.
@@ -73,7 +69,7 @@ Para facilitar o acesso público, utilizamos o **Streamlit Cloud** para hospedar
 4. Configurar as dependências no arquivo `requirements.txt`.
 5. Publicar o link público da aplicação.
 
-A aplicação pode ser acessada diretamente no [Streamlit Cloud](https://link-para-aplicacao-streamlit).
+O deploy desta versão foi feito a partir do repositório [AplicativoStreamlit](https://github.com/ProjetoExtensaoPyAnalytics/AplicativoStreamlit).
 
 ---
 
