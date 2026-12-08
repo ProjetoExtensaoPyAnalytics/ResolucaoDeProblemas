@@ -6,7 +6,7 @@ O produto final deste projeto consiste em uma aplicação **Streamlit** que apre
 
 A seguir serão apresentados em detalhes os **Objetivos**, **Metodologia** e **Desenvolvimento** do projeto.
 
-A aplicação desta etapa foi publicada a partir do repositório [AplicativoStreamlit](https://github.com/ProjetoExtensaoPyAnalytics/AplicativoStreamlit). A versão atual do portal, reconstruída em 2026, está em [dadosdearu.streamlit.app](https://dadosdearu.streamlit.app) e no repositório [AppStreamlit_2026](https://github.com/ProjetoExtensaoPyAnalytics/AppStreamlit_2026).
+A aplicação desta etapa foi publicada a partir do repositório [AplicativoStreamlit](https://github.com/ProjetoExtensaoPyAnalytics/AplicativoStreamlit). A versão atual do portal, reconstruída em 2026, está em [saude-ararangua.streamlit.app](https://saude-ararangua.streamlit.app) e no repositório [AppStreamlit_2026](https://github.com/ProjetoExtensaoPyAnalytics/AppStreamlit_2026).
 
 ---
 
